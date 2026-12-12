@@ -1,0 +1,27 @@
+# Terraform generated files
+.terraform/
+**/.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Sensitive variable files
+*.tfvars
+!terraform.tfvars.example
+
+# State recovery backups and metadata
+state-recovery-before-restore/
+
+# Separate experimental project - keep local for now
+module-tera/
+
+# Credentials and private keys
+*.pem
+*.key
+.env
+.aws/
+
+# Logs
+crash.log
+crash.*.log
